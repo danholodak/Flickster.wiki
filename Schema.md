@@ -26,6 +26,7 @@
 |-------------------|---------------|-------------------------------|
 | `id`              | bigint        | not null, primary key         |
 | `title`           | string        | not null                      |
+| `img_url`         | string        | not null                      |
 | `user_id`         | bigint        | not null, foreign key, indexed|
 | `created_at`      | datetime      | not null                      |
 | `updated_at`      | datetime      | not null                      |
