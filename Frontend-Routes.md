@@ -9,5 +9,5 @@ used to determine what components get rendered
 etc
 
 format:
-* path
-   * page rendered (FileName)
+* `path`
+   * `page rendered` (FileName)
