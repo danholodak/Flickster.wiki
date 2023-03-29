@@ -5,7 +5,7 @@
 * `GET /` - return `index.html`
 ## API Endpoints
 ### `users`
-* `GET /api/users` - return user profile information
+* `GET /api/users/:userId` - return user profile information
 * `POST /api/users/:userId` - edit user information
 * `PATCH /api/users` - sign up new user
 ### `session`
