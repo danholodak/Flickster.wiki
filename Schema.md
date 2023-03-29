@@ -47,7 +47,7 @@
 | `updated_at`      | datetime      | not null                      |
 
 * `belongs_to :photo`
-* `belongs_to :user`
+* `belongs_to :commenter`
 * `commenter_id` references `users`
 * `photo_id` references `photos`
 * `has_many :photos_commented, through: :comments`
