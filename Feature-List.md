@@ -3,7 +3,7 @@ Flickster is a photo website based on Flickr. It allows Users to add photos to a
 
 ## 1. Website Hosted on render 1 day
 
-## 2. Login, Logout, Create User, Demo User 1-2 days
+## 2. User Auth 1-2 days
 
 * Users can create an account or login/logout from an account
 * Users can log in to demo account
