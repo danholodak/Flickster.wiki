@@ -18,15 +18,14 @@
 * index on `session_token, unique: true`
 * `has_many :photos` 
 * `has_many :comments`
-* `has_many photo_comments, through: :photos`
-* `has_many photos_commented, through: :comments`
+* `has_many :photo_comments, through: :photos`
+* `has_many :photos_commented, through: :comments`
 
 # `photos`
 | **column name**   | **data type** | **details**                   |
 |-------------------|---------------|-------------------------------|
 | `id`              | bigint        | not null, primary key         |
-| `title`           | string        | not null                      |
-| `img_url`         | string        | not null                      |
+| `title`           | string        | not null, indexed             |
 | `user_id`         | bigint        | not null, foreign key, indexed|
 | `created_at`      | datetime      | not null                      |
 | `updated_at`      | datetime      | not null                      |
@@ -41,7 +40,7 @@
 | **column name**   | **data type** | **details**                   |
 |-------------------|---------------|-------------------------------|
 | `id`              | bigint        | not null, primary key         |
-| `content`         | string        | not null                      |
+| `content`         | text          | not null                      |
 | `commenter_id`    | bigint        | foreign key, indexed, not null|
 | `photo_id`        | bigint        | foreign key, indexed, not null|
 | `created_at`      | datetime      | not null                      |
