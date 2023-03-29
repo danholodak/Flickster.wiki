@@ -1,5 +1,5 @@
 
-`HTMLACTION /url path/` - what action it performs
+`HTML ACTION /url-path/` - what action it performs
 # Backend Routes
 ## HTML
 * `GET /` - return `index.html`
