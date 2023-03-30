@@ -14,7 +14,8 @@
 * `/photos/upload`
    * `UploadPhotoPage`
 * `/photos/:userID/:photoId`
-   * `PhotoShowPage` and `CommentSection`
+   * `PhotoShowPage`
+      * `CommentSection`
 * `/people/:userId`
    * `AboutPage`
 
