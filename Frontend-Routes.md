@@ -5,8 +5,6 @@
    * `LoginForm`
 * `/sign-up`
    * `SignupForm`
-* `path`
-   * `page rendered`
 * `/search`
    * `SearchPage`
 * `/cameraroll`
@@ -15,7 +13,7 @@
    * `Photostream`
 * `/photos/upload`
    * `UploadPhotoPage`
-* `/photos/:photoId`
+* `/photos/:userID/:photoId`
    * `PhotoShowPage`
 * `/people/:userId`
    * `AboutPage`
