@@ -1,13 +1,23 @@
-routes we see in url bar
-
-used to determine what components get rendered
-
-/login - renders login form
-/signup - renders signup form
-/feed
-/users/:userId
-etc
-
-format:
+# Frontend Routes
+* `/`
+   * `Splash` or `Feed` (depending on log in status)
+* `/login`
+   * `LoginForm`
+* `/sign-up`
+   * `SignupForm`
 * `path`
-   * `page rendered` (FileName)
+   * `page rendered`
+* `/search`
+   * `SearchPage`
+* `/cameraroll`
+   * `CameraRoll`
+* `/photos/:userId`
+   * `Photostream`
+* `/photos/upload`
+   * `UploadPhotoPage`
+* `/photos/:photoId`
+   * `PhotoShowPage`
+* `/people/:userId`
+   * `AboutPage`
+
+
