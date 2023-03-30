@@ -25,14 +25,14 @@
                 id: 1,
                 title: "big landscape",
                 userId: 1,
-                img_url: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxleHBsb3JlLWZlZWR8MXx8fGVufDB8fHx8&w=1000&q=80",
+                imgUrl: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxleHBsb3JlLWZlZWR8MXx8fGVufDB8fHx8&w=1000&q=80",
                 commentIds: [1],
             },
             2: {
                 id: 2,
                 title: "just a portrait",
                 userId: 2,
-                img_url: "https://img.freepik.com/free-photo/portrait-white-man-isolated_53876-40306.jpg?w=2000"
+                imgUrl: "https://img.freepik.com/free-photo/portrait-white-man-isolated_53876-40306.jpg?w=2000"
                 commentIds: [],
 
             }, 
@@ -40,7 +40,7 @@
                 id: 3,
                 title: "a picture of a frog!",
                 userId: 1,
-                img_url: "https://mymodernmet.com/wp/wp-content/uploads/2022/01/how-to-draw-a-frog-thumbnail.jpg",
+                imgUrl: "https://mymodernmet.com/wp/wp-content/uploads/2022/01/how-to-draw-a-frog-thumbnail.jpg",
                 commentIds: [2]
 
             }
@@ -60,10 +60,10 @@
 
             },
         }
-        session: {
+    }
+    session: {
             currentUser: 2
         }
-    }
 }
 ```
 
