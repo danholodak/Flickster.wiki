@@ -13,6 +13,9 @@
    * `Photostream`
 * `/photos/upload`
    * `UploadPhotoPage`
+* `/photos/organize`
+   * `OrganizePhotoPage`
+
 * `/photos/:userID/:photoId`
    * `PhotoShowPage`
       * `CommentSection`
