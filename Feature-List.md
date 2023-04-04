@@ -32,7 +32,7 @@ Flickster is a photo website based on Flickr. It allows Users to add photos to a
 ## 6: Tags - CRUD 2 days
 
 * A user can tag keywords on their photos
-* tags link to 
+* tags link to a search of the keyword
 
 ## 7: Readme - .5 days
 * Project contains a production Readme
